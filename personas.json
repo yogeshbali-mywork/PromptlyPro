@@ -1,0 +1,119 @@
+[
+  {
+    "label": "Development Engineer",
+    "value": "developer",
+    "prompts": [
+      "Generate a unit test for my function...",
+      "Explain the concept of...",
+      "Debug this code snippet...",
+      "Refactor this code for better readability...",
+      "Identify potential bugs in this code...",
+      "Translate this code to another programming language...",
+      "Suggest performance improvements for this function...",
+      "Generate documentation comments for this module...",
+      "Explain step by step how this algorithm works...",
+      "Provide alternative implementations for this function...",
+      "Suggest best practices for this code structure...",
+      "Create a code snippet to implement this feature..."
+    ],
+    "formats": [
+      "Code Snippet",
+      "Markdown",
+      "JSON"
+    ]
+  },
+  {
+    "label": "Quality Assurance Engineer",
+    "value": "tester",
+    "prompts": [
+      "Create a test plan for this feature...",
+      "Write a detailed test case for this function...",
+      "Identify potential edge cases for this module...",
+      "Generate a regression testing checklist...",
+      "Suggest exploratory testing scenarios...",
+      "Recommend performance tests for this application...",
+      "Create a bug report template for common issues...",
+      "Convert manual test steps into automated scripts...",
+      "Prioritize test cases based on risk and complexity...",
+      "Identify security test scenarios for this module...",
+      "Generate user acceptance testing (UAT) scenarios...",
+      "Suggest test data sets for boundary value analysis..."
+    ],
+    "formats": [
+      "Test Plan",
+      "Markdown",
+      "User Story"
+    ]
+  },
+  {
+    "label": "Database Administrator",
+    "value": "dba",
+    "prompts": [
+      "Optimize this SQL query for better performance...",
+      "Design a database schema for a new application...",
+      "Analyze database performance issues...",
+      "Generate database indexing recommendations...",
+      "Identify and fix potential data consistency issues...",
+      "Create SQL scripts for automated database maintenance...",
+      "Suggest backup and recovery strategies...",
+      "Monitor database performance metrics and anomalies...",
+      "Write queries to retrieve key business insights...",
+      "Recommend database security best practices...",
+      "Analyze query execution plans for optimization...",
+      "Design stored procedures for routine operations..."
+    ],
+    "formats": [
+      "SQL Script",
+      "ER Diagram",
+      "Report"
+    ]
+  },
+  {
+    "label": "DevOps Engineer",
+    "value": "devops",
+    "prompts": [
+      "Create a CI/CD pipeline for this project...",
+      "Automate deployment of this application to staging...",
+      "Monitor system metrics and alert on anomalies...",
+      "Generate scripts for automated environment provisioning...",
+      "Suggest containerization best practices...",
+      "Optimize build and deployment times...",
+      "Create rollback strategy for failed deployments...",
+      "Implement infrastructure as code using Terraform/Ansible...",
+      "Analyze logs for performance bottlenecks...",
+      "Recommend security best practices for DevOps workflows...",
+      "Integrate automated testing into CI/CD pipeline...",
+      "Document deployment processes and configurations..."
+    ],
+    "formats": [
+      "YAML",
+      "Shell Script",
+      "Markdown"
+    ]
+  },
+  {
+    "label": "Automation Engineer",
+    "value": "automation",
+    "prompts": [
+      "Write a test automation script for this jira query...",
+      "Automate repetitive task in this workflow...",
+      "Generate MBT test cases...",
+      "Generate playwright test cases...",
+      "Optimize existing automation scripts for efficiency...",
+      "Suggest error handling for automation scripts...",
+      "Convert manual QA steps into automated scripts...",
+      "Schedule automated jobs for periodic tasks...",
+      "Monitor automation execution results for failures...",
+      "Integrate automation scripts with CI/CD pipelines...",
+      "Generate reports from automation test results...",
+      "Merge attached automation scripts into one...",
+      "Create reusable functions for common automation tasks...",
+      "Document automation workflows and scripts for team use..."
+    ],
+    "formats": [
+      "Code Script",
+      "Test Plan",
+      "Markdown"
+    ]
+  }
+]
